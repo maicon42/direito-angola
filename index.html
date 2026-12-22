@@ -21,4 +21,4 @@ function renderLessons(){let done=JSON.parse(localStorage.getItem("da_done")||"[
 document.querySelector("#casos").onclick=e=>{let b=e.target.closest("[data-a]");if(!b)return;document.querySelectorAll("[data-a]").forEach(x=>x.classList.toggle("selected",x===b));document.querySelector("#feedback").textContent=b.dataset.a==="b"?"Correcto. Primeiro apuram-se os factos, documentos, datas e modalidade de cessação.":"Ainda não. Evita conclusões antes de reunir e verificar os elementos relevantes."};
 
 if("serviceWorker"in navigator&&location.protocol.startsWith("http"))navigator.serviceWorker.register("./sw.js").catch(()=>{});
-</script></body></html>
+</script><script type="module" src="./auth.js"></script></body></html>
